@@ -1,0 +1,7 @@
+/target
+/wal
+/certs
+.idea
+*.log
+*.ds_store
+config.yaml
